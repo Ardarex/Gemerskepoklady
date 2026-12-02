@@ -1064,6 +1064,24 @@
 
 
 
+    /* CLOUDFLARE TURNSTILE */
+
+    .turnstile-box {
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      min-height: 65px;
+    }
+
+    .turnstile-note {
+      margin: 8px 0 0;
+      text-align: center;
+      color: #91847b;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+
     /* GDPR */
 
 
@@ -1292,254 +1310,6 @@
 
 
 
-  <!-- PRIHLÁSENIE / ÚČET -->
-
-
-
-  <div class="auth-box">
-
-
-
-    <div class="auth-buttons" id="authButtons">
-
-
-
-      <button
-
-        type="button"
-
-        class="auth-button login-button"
-
-        id="loginOpenButton"
-
-      >
-
-        Prihlásiť sa
-
-      </button>
-
-
-
-      <button
-
-        type="button"
-
-        class="auth-button register-button"
-
-        id="registerOpenButton"
-
-      >
-
-        Vytvoriť účet
-
-      </button>
-
-
-
-    </div>
-
-
-
-
-
-    <div class="user-box" id="userBox">
-
-
-
-      <div class="user-info">
-
-        Prihlásený používateľ:
-
-        <strong id="userEmail"></strong>
-
-      </div>
-
-
-
-      <button
-
-        type="button"
-
-        class="logout-button"
-
-        id="logoutButton"
-
-      >
-
-        Odhlásiť sa
-
-      </button>
-
-
-
-    </div>
-
-
-
-
-
-    <!-- PRIHLÁSENIE -->
-
-
-
-    <div class="auth-form" id="loginForm">
-
-
-
-      <h3>Prihlásenie</h3>
-
-
-
-      <input
-
-        type="email"
-
-        id="loginEmail"
-
-        placeholder="E-mail"
-
-        autocomplete="email"
-
-      >
-
-
-
-      <input
-
-        type="password"
-
-        id="loginPassword"
-
-        placeholder="Heslo"
-
-        autocomplete="current-password"
-
-      >
-
-
-
-      <button
-
-        type="button"
-
-        class="auth-submit"
-
-        id="loginButton"
-
-      >
-
-        Prihlásiť sa
-
-      </button>
-
-
-
-      <div
-
-        class="auth-message"
-
-        id="loginMessage"
-
-      ></div>
-
-
-
-    </div>
-
-
-
-
-
-    <!-- VYTVORENIE ÚČTU -->
-
-
-
-    <div class="auth-form" id="registerForm">
-
-
-
-      <h3>Vytvoriť účet</h3>
-
-
-
-      <input
-
-        type="text"
-
-        id="registerName"
-
-        placeholder="Meno a priezvisko"
-
-        autocomplete="name"
-
-      >
-
-
-
-      <input
-
-        type="email"
-
-        id="registerEmail"
-
-        placeholder="E-mail"
-
-        autocomplete="email"
-
-      >
-
-
-
-      <input
-
-        type="password"
-
-        id="registerPassword"
-
-        placeholder="Heslo"
-
-        autocomplete="new-password"
-
-      >
-
-
-
-      <button
-
-        type="button"
-
-        class="auth-submit"
-
-        id="registerButton"
-
-      >
-
-        Vytvoriť účet
-
-      </button>
-
-
-
-      <div
-
-        class="auth-message"
-
-        id="registerMessage"
-
-      ></div>
-
-
-
-    </div>
-
-
-
-  </div>
-
-
-
-
-
   <!-- KERAMICKÝ KLUB -->
 
 
@@ -1608,11 +1378,251 @@
 
       </div>
 
+        <!-- PRIHLÁSENIE / VYTVORENIE ÚČTU – IBA V SEKCIi KLUBU -->
+
+
+
+    <div class="auth-box">
+
+
+
+      <div class="auth-buttons" id="authButtons">
+
+
+
+        <button
+
+          type="button"
+
+          class="auth-button login-button"
+
+          id="loginOpenButton"
+
+        >
+
+          Prihlásiť sa
+
+        </button>
+
+
+
+        <button
+
+          type="button"
+
+          class="auth-button register-button"
+
+          id="registerOpenButton"
+
+        >
+
+          Vytvoriť účet
+
+        </button>
+
+
+
+      </div>
 
 
 
 
-      <!-- ZOBRAZÍ SA PRIHLÁSENÉMU, KTORÝ NIE JE SCHVÁLENÝ -->
+
+      <div class="user-box" id="userBox">
+
+
+
+        <div class="user-info">
+
+          Prihlásený používateľ:
+
+          <strong id="userEmail"></strong>
+
+        </div>
+
+
+
+        <button
+
+          type="button"
+
+          class="logout-button"
+
+          id="logoutButton"
+
+        >
+
+          Odhlásiť sa
+
+        </button>
+
+
+
+      </div>
+
+
+
+
+
+      <!-- PRIHLÁSENIE -->
+
+
+
+      <div class="auth-form" id="loginForm">
+
+
+
+        <h3>Prihlásenie</h3>
+
+
+
+        <input
+
+          type="email"
+
+          id="loginEmail"
+
+          placeholder="E-mail"
+
+          autocomplete="email"
+
+        >
+
+
+
+        <input
+
+          type="password"
+
+          id="loginPassword"
+
+          placeholder="Heslo"
+
+          autocomplete="current-password"
+
+        >
+
+
+
+        <button
+
+          type="button"
+
+          class="auth-submit"
+
+          id="loginButton"
+
+        >
+
+          Prihlásiť sa
+
+        </button>
+
+
+
+        <div
+
+          class="auth-message"
+
+          id="loginMessage"
+
+        ></div>
+
+
+
+      </div>
+
+
+
+
+
+      <!-- VYTVORENIE ÚČTU -->
+
+
+
+      <div class="auth-form" id="registerForm">
+
+
+
+        <h3>Vytvoriť účet</h3>
+
+
+
+        <input
+
+          type="text"
+
+          id="registerName"
+
+          placeholder="Meno a priezvisko"
+
+          autocomplete="name"
+
+        >
+
+
+
+        <input
+
+          type="email"
+
+          id="registerEmail"
+
+          placeholder="E-mail"
+
+          autocomplete="email"
+
+        >
+
+
+
+        <input
+
+          type="password"
+
+          id="registerPassword"
+
+          placeholder="Heslo"
+
+          autocomplete="new-password"
+
+        >
+
+
+
+        <button
+
+          type="button"
+
+          class="auth-submit"
+
+          id="registerButton"
+
+        >
+
+          Vytvoriť účet
+
+        </button>
+
+
+
+        <div
+
+          class="auth-message"
+
+          id="registerMessage"
+
+        ></div>
+
+
+
+      </div>
+
+
+
+    </div>
+
+<!-- ZOBRAZÍ SA PRIHLÁSENÉMU, KTORÝ NIE JE SCHVÁLENÝ -->
 
 
 
@@ -2022,6 +2032,12 @@
 
 
 
+    <div class="turnstile-box">
+      <div id="turnstileWidget"></div>
+    </div>
+    <p class="turnstile-note">Bezpečnostné overenie proti automatizovaným robotom.</p>
+
+
     <button
 
       type="submit"
@@ -2221,6 +2237,10 @@
   let currentUser = null;
 
   let clubMember = false;
+
+  let turnstileToken = "";
+  let turnstileWidgetId = null;
+  const TURNSTILE_SITE_KEY = "0x4AAAAAAGcXh9MgTy3drUXD";
 
 
 
@@ -4711,6 +4731,49 @@
 
   /* =========================================================
 
+     CLOUDFLARE TURNSTILE – WIDGET A OBNOVENIE TOKENU
+
+     ========================================================= */
+
+  function resetTurnstile() {
+    turnstileToken = "";
+    if (window.turnstile && turnstileWidgetId !== null) {
+      window.turnstile.reset(turnstileWidgetId);
+    }
+  }
+
+  window.onTurnstileApiReady = function () {
+    const widget = document.getElementById("turnstileWidget");
+    if (!widget) return;
+
+    if (!TURNSTILE_SITE_KEY || TURNSTILE_SITE_KEY === "VLOZ_TU_TURNSTILE_SITE_KEY") {
+      widget.innerHTML = '<p style="color:#a33;font-size:13px;text-align:center">Bezpečnostné overenie ešte nie je nakonfigurované.</p>';
+      return;
+    }
+
+    turnstileWidgetId = window.turnstile.render(widget, {
+      sitekey: TURNSTILE_SITE_KEY,
+      callback: function (token) {
+        turnstileToken = token;
+      },
+      "expired-callback": function () {
+        turnstileToken = "";
+      },
+      "error-callback": function () {
+        turnstileToken = "";
+      }
+    });
+  };
+
+  const turnstileScript = document.createElement("script");
+  turnstileScript.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileApiReady&render=explicit";
+  turnstileScript.async = true;
+  turnstileScript.defer = true;
+  document.head.appendChild(turnstileScript);
+
+
+  /* =========================================================
+
      REZERVÁCIA
 
      ========================================================= */
@@ -4769,6 +4832,12 @@
 
 
 
+
+
+      if (!turnstileToken) {
+        message.textContent = "Najprv dokončite bezpečnostné overenie proti robotom.";
+        return;
+      }
 
 
       if (
@@ -5207,8 +5276,9 @@
 
                 event_id:
 
-                  selectedEventId || null
+                  selectedEventId || null,
 
+                turnstileToken
 
 
               })
@@ -5260,6 +5330,8 @@
 
 
 
+
+        resetTurnstile();
 
         reservationForm.reset();
 
@@ -5353,6 +5425,7 @@
 
           "Rezervácia sa nepodarila.";
 
+        resetTurnstile();
 
 
       }
